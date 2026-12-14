@@ -1,3 +1,9 @@
+Diseño UI/UX (Figma)
+
+Ver prototipo interactivo en Figma
+
+https://www.figma.com/make/l2JbPsq43iCquN5BDRJUpR/Gesti%C3%B3n-de-Food-Truck?t=1zA0kg8oWC6wlorj-0
+
 Requerimientos de Dominio
 
 - El carro-bar opera en una ubicación dinámica o fija y requiere definir su punto de geolocalización y radio de cobertura para habilitar o restringir pedidos con delivery.
